@@ -4,55 +4,213 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Omni Studio AI</title>
+<meta name="theme-color" content="#090b18">
+<title>OMNI STUDIO AI</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;background:#090b18;color:white;
- font-family:Arial,sans-serif;padding:20px
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-header{text-align:center;padding:30px 0}
-h1{font-size:32px;color:#a78bfa}
-header p{color:#aaa}
-.grid{
- display:grid;
- grid-template-columns:repeat(2,1fr);
- gap:14px
+
+body {
+  background: #090b18;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
 }
-.card{
- background:#171a30;border:1px solid #34365a;
- border-radius:18px;padding:22px 12px;
- text-align:center;min-height:130px;
+
+header {
+  padding: 35px 20px;
+  text-align: center;
+  background: linear-gradient(135deg,#17143b,#10182e,#090b18);
+  border-bottom: 1px solid #34345a;
 }
-.card span{font-size:32px}
-.card h3{margin:12px 0 5px}
-.card p{font-size:12px;color:#aaa}
-button{
- background:#7655ee;color:white;border:0;
- padding:12px 22px;border-radius:12px;
- margin-top:15px;font-size:15px
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  color: #a78bfa;
+  letter-spacing: 1px;
 }
-footer{text-align:center;color:#777;margin:35px 0}
+
+header p {
+  color: #b9b9d0;
+  margin-top: 12px;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 22px 16px;
+}
+
+.section-title {
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 14px;
+}
+
+.card {
+  background: linear-gradient(145deg,#1b1d38,#111426);
+  border: 1px solid #34365d;
+  border-radius: 18px;
+  padding: 20px 12px;
+  text-align: center;
+  transition: .2s;
+}
+
+.card:active {
+  transform: scale(.96);
+}
+
+.icon {
+  font-size: 37px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 12px;
+  color: #a9abc4;
+  line-height: 1.6;
+}
+
+.card button {
+  margin-top: 15px;
+  background: #7255e8;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 15px;
+  color: white;
+  font-weight: bold;
+}
+
+.hero {
+  margin-top: 25px;
+  background: linear-gradient(120deg,#30205f,#172d50);
+  padding: 23px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #55508b;
+}
+
+.hero h2 {
+  margin-bottom: 10px;
+  color: #d4c5ff;
+}
+
+.hero p {
+  color: #d0cce8;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 10px;
+  color: #777b9d;
+  font-size: 12px;
+}
+
+@media(min-width:600px) {
+  .grid {
+    grid-template-columns: repeat(3,1fr);
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h1>OMNI STUDIO AI</h1>
-<p>كل أدوات الذكاء الاصطناعي في مكان واحد</p>
-<button onclick="alert('مرحباً بك في Omni Studio AI')">
-ابدأ الآن
-</button>
+  <div class="logo">OMNI STUDIO AI</div>
+  <p>منصة واحدة تجمع أدوات الإبداع والذكاء الاصطناعي</p>
 </header>
 
-<div class="grid">
-<div class="card"><span>🧊</span><h3>3D Studio</h3><p>نماذج وشخصيات وتحريك</p></div>
-<div class="card"><span>🎵</span><h3>Audio Studio</h3><p>صوتيات ومؤثرات</p></div>
-<div class="card"><span>🎬</span><h3>Video Studio</h3><p>صناعة الفيديو</p></div>
-<div class="card"><span>🎨</span><h3>Image Studio</h3><p>إنشاء الصور</p></div>
-<div class="card"><span>🎮</span><h3>Game Studio</h3><p>تطوير الألعاب</p></div>
-<div class="card"><span>💻</span><h3>Code Studio</h3><p>كتابة الأكواد</p></div>
-</div>
+<main class="container">
 
-<footer>Powered by Omni Studio AI</footer>
+  <div class="section-title">🚀 استكشف الاستوديوهات</div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">🧊</div>
+      <h3>3D Studio</h3>
+      <p>النمذجة ثلاثية الأبعاد والشخصيات والسيارات</p>
+      <button onclick="openTool('3D Studio')">دخول</button>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎵</div>
+      <h3>Audio Studio</h3>
+      <p>الصوتيات والمؤثرات وتحويل النص إلى صوت</p>
+      <button onclick="openTool('Audio Studio')">دخول</button>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎬</div>
+      <h3>Video Studio</h3>
+      <p>إنشاء الفيديو والمونتاج والتحرير</p>
+      <button onclick="openTool('Video Studio')">دخول</button>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎨</div>
+      <h3>Image Studio</h3>
+      <p>إنشاء الصور والتصميم وتعديل الصور</p>
+      <button onclick="openTool('Image Studio')">دخول</button>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎮</div>
+      <h3>Game Studio</h3>
+      <p>تطوير الألعاب وتصميم العوالم</p>
+      <button onclick="openTool('Game Studio')">دخول</button>
+    </div>
+
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3>Code Studio</h3>
+      <p>البرمجة وكتابة الأكواد وإصلاحها</p>
+      <button onclick="openTool('Code Studio')">دخول</button>
+    </div>
+
+  </div>
+
+  <div class="hero">
+    <h2>🤖 Omni AI Assistant</h2>
+    <p>
+      مركز موحد لإدارة أدواتك الإبداعية.
+      قريباً سنضيف التكامل مع Claude و MCP
+      لتشغيل الأدوات المتصلة من مكان واحد.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  OMNI STUDIO AI © 2026
+  <br><br>
+  Create • Design • Build
+</footer>
+
+<script>
+function openTool(name) {
+  alert(name + "\nسيتم تفعيل هذه الأداة عند ربط الخدمة الخاصة بها.");
+}
+</script>
+
 </body>
 </html>
